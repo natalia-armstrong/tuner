@@ -1,0 +1,42 @@
+.tuner-string {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px;
+  background-color: #222;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 500px;
+  color: #fff;
+}
+
+.tuner-string span {
+  min-width: 50px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.tuner-string button {
+  padding: 5px 10px;
+  border-radius: 8px;
+  border: none;
+  background-color: #444;
+  color: #fff;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.2s;
+}
+
+.tuner-string button:hover {
+  background-color: #666;
+}
+
+.tuner-string button:first-of-type {
+  color: #fff;
+}
+
+.tuner-string button:first-of-type:hover {
+  background-color: #421857;
+}
